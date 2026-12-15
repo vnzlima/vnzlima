@@ -34,12 +34,12 @@
 
 ```text
 ┌──────────────────────────────────────────────────────────────────────────┐
-│  BOOT SEQUENCE :: VNZLIMA                                                 │
+│  BOOT SEQUENCE :: VNZLIMA                                                │
 ├──────────────────────────────────────────────────────────────────────────┤
 │  identity       Student Developer                                        │
 │  environment    Software / Mathematics / Electricity / Visual Design     │
 │  philosophy     Understand the system. Then improve it.                  │
-│  current_mode   Learn -> Experiment -> Build -> Refine                    │
+│  current_mode   Learn -> Experiment -> Build -> Refine                   │
 └──────────────────────────────────────────────────────────────────────────┘
 ```
 
