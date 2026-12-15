@@ -162,31 +162,31 @@ TOOLCHAIN / CURRENT MAP
 
 ```text
                   ┌─────────────────────────┐
-                  │  01. OBSERVE             │
-                  │  Define the actual need  │
+                  │  01. OBSERVE            │
+                  │  Define the actual need │
                   └────────────┬────────────┘
                                │
                   ┌────────────▼────────────┐
-                  │  02. DECOMPOSE           │
-                  │  Separate the moving     │
-                  │  parts of the problem    │
+                  │  02. DECOMPOSE          │
+                  │  Separate the moving    │
+                  │  parts of the problem   │
                   └────────────┬────────────┘
                                │
                   ┌────────────▼────────────┐
-                  │  03. UNDERSTAND          │
-                  │  Research the principles │
-                  │  and constraints         │
+                  │  03. UNDERSTAND         │
+                  │  Research the principles│
+                  │  and constraints        │
                   └────────────┬────────────┘
                                │
                   ┌────────────▼────────────┐
-                  │  04. BUILD               │
-                  │  Turn reasoning into     │
-                  │  a working solution      │
+                  │  04. BUILD              │
+                  │  Turn reasoning into    │
+                  │  a working solution     │
                   └────────────┬────────────┘
                                │
                   ┌────────────▼────────────┐
-                  │  05. REFINE              │
-                  │  Test, review, improve   │
+                  │  05. REFINE             │
+                  │  Test, review, improve  │
                   └────────────┬────────────┘
                                │
                                └───────↺
@@ -277,9 +277,9 @@ The goal is not to appear finished. It is to become more capable through deliber
 ```text
         ┌──────────────────────────────────────────┐
         │                                          │
-        │          END OF TRANSMISSION              │
+        │          END OF TRANSMISSION             │
         │                                          │
-        │       STILL LEARNING. STILL BUILDING.     │
+        │       STILL LEARNING. STILL BUILDING.    │
         │                                          │
         └──────────────────────────────────────────┘
 ```
